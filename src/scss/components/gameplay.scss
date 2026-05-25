@@ -1,26 +1,19 @@
 .gameplay-section {
-  background: #010101;
-
   @include media(desktop) {
   }
 }
 
 .gameplay-bg-wrapper {
   padding-top: 60px;
-  padding-bottom: 314px;
+  padding-bottom: 60px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
-  background-image: url(../img/gameplay/gameplay-bg-mob.jpg);
-  background-repeat: no-repeat;
-  background-position: bottom center;
-  background-size: cover;
 
   @include media(desktop) {
     padding-top: 80px;
     padding-bottom: 80px;
     max-width: 1440px;
-    background-image: url(../img/gameplay/gameplay-bg-desk.jpg);
   }
 }
 
@@ -30,55 +23,87 @@
 }
 
 .gameplay-title {
-  color: #f0cc3a;
-
   @include media(desktop) {
   }
 }
 
 .gameplay-content-wrapper {
-  max-width: 448px;
-  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
 
   @include media(desktop) {
+    flex-direction: row;
+    align-items: center;
   }
 }
 
 .gameplay-list {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 16px;
+
+  @include media(desktop) {
+    max-width: 352px;
+    gap: 24px;
+  }
+}
+
+.gameplay-list-item {
+  background: #1c3557;
+  border-radius: 8px;
+  padding: 16px;
 
   @include media(desktop) {
   }
 }
 
-.gameplay-list-item {
+.gameplay-item-title-wrapper {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+
   @include media(desktop) {
   }
 }
 
 .gameplay-item-title {
-  font-family: 'Urbanist', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 600;
   font-size: 18px;
   line-height: 1.5;
-  color: #56a0f8;
-  margin-bottom: 8px;
+  color: #ff7c3e;
 
   @include media(desktop) {
     font-size: 20px;
   }
 }
 
+.gameplay-icon {
+  min-width: 64px;
+
+  @include media(desktop) {
+  }
+}
+
 .gameplay-item-text {
-  font-family: 'Urbanist', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #fefefe;
+  color: #00e5c3;
 
   @include media(desktop) {
     font-size: 18px;
+  }
+}
+
+.gameplay-img {
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    min-width: 736px;
+    margin: 0;
   }
 }

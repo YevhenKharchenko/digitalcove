@@ -1,31 +1,64 @@
 <section class="section gameplay-section" id="gameplay">
   <div class="gameplay-bg-wrapper">
     <div class="container gameplay-container">
+      <h2 class="section-title gameplay-title">How It Works</h2>
       <div class="gameplay-content-wrapper">
-        <h2 class="section-title gameplay-title">How It Works</h2>
         <ul class="gameplay-list">
           <li class="gameplay-list-item">
-            <h3 class="gameplay-item-title">Enter the Dream</h3>
+            <div class="gameplay-item-title-wrapper">
+              <h3 class="gameplay-item-title">Descend</h3>
+              <svg class="gameplay-icon" width="64" height="64">
+                <use href="./img/sprite.svg#icon-gameplay1"></use>
+              </svg>
+            </div>
             <p class="gameplay-item-text">
-              Swipe or tap to move your cube across floating pathways suspended
-              in serene skies.
+              Pick a spot on the map and dive in - the stuff down there's always
+              moving around between sessions.
             </p>
           </li>
           <li class="gameplay-list-item">
-            <h3 class="gameplay-item-title">Master Perspective</h3>
+            <div class="gameplay-item-title-wrapper">
+              <h3 class="gameplay-item-title">Decode</h3>
+              <svg class="gameplay-icon" width="64" height="64">
+                <use href="./img/sprite.svg#icon-gameplay2"></use>
+              </svg>
+            </div>
             <p class="gameplay-item-text">
-              Rotate your view to connect segments, activate triggers, and
-              reveal hidden bridges and platforms.
+              Surface a relic and figure out the code with our simple decoding
+              tool.
             </p>
           </li>
           <li class="gameplay-list-item">
-            <h3 class="gameplay-item-title">Reach the Crown</h3>
+            <div class="gameplay-item-title-wrapper">
+              <h3 class="gameplay-item-title">Reshape</h3>
+              <svg class="gameplay-icon" width="64" height="64">
+                <use href="./img/sprite.svg#icon-gameplay3"></use>
+              </svg>
+            </div>
             <p class="gameplay-item-text">
-              Solve each level’s illusions at your own pace, unlocking new
-              worlds and deeper mysteries along the quiet journey.
+              Drop what you've decoded onto the map and see what new areas open
+              up.
             </p>
           </li>
         </ul>
+        <picture>
+          <source
+            srcset="./img/gameplay/gameplay-img-desk.png"
+            media="(min-width: 1440px)"
+            width="736"
+            height="576" />
+          <source
+            srcset="./img/gameplay/gameplay-img-mob.png"
+            width="343"
+            height="268" />
+          <img
+            class="gameplay-img"
+            src="./img/gameplay/gameplay-img-mob.png"
+            alt="Screenshot of the game"
+            width="343"
+            height="268"
+            loading="lazy"
+        /></picture>
       </div>
     </div>
   </div>
